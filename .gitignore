@@ -1,0 +1,5 @@
+/backups/
+/classes/
+/classes-*/
+*.class
+*.jar

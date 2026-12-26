@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "local.epicfightvanillahands.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ConcurrentLinkAccess",
+    "LayerOffAccess",
+    "RenderEngineMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
